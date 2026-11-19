@@ -2,7 +2,7 @@
 
 A keyboard-only, Mario-style 2D platformer written in procedural C with [raylib](https://www.raylib.com/). Lee is a BS Computer Science student who has not showered in days. He crosses three levels from the library to the dormitory bathrooms, where a hockey goalie guards the shower.
 
-Machine Problem for CMSC 11 Fundamentals of Programming 1 / Math 153 Computer Programming 1, first semester AY 2026-2027, University of the Philippines Tacloban.
+Machine Problem for CMSC 11 Fundamentals of Programming 1, first semester AY 2026-2027, University of the Philippines Tacloban.
 
 ## Pages
 
